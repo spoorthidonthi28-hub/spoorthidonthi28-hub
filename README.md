@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Spoorthi Donthi! 👋
 
-<!--
-**spoorthidonthi28-hub/spoorthidonthi28-hub** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science and Engineering Student at NIT Warangal.
 
-Here are some ideas to get you started:
+I'm passionate about software development, problem-solving, and building practical applications. I enjoy exploring new technologies and continuously improving my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technical Skills
+- **Programming Languages:** C++, Java, Python
+- **Database:** MySQL
+- **Core Concepts:** Object-Oriented Programming, Data Structures and Algorithms
+- **Currently Exploring:** Backend Development
+
+### 🚀 Projects
+- **Travel Assistant** – A project focused on simplifying travel planning.
+- **Skill Bridge** – A platform focused on connecting skills and opportunities.
+- **Direct Farm** – A project aimed at connecting farmers and customers.
+
+### 📚 Currently Learning
+- Data Structures and Algorithms
+- Database Management Systems
+- Operating Systems
+- Software Engineering
+- Backend Development
+
+### 📫 Connect With Me
+- **GitHub:** [spoorthidonthi28-hub](https://github.com/spoorthidonthi28-hub)
+- **LinkedIn:** https://www.linkedin.com/in/spoorthi-donthi-26845b3b5/
+- **LeetCode:** https://leetcode.com/u/spoorthi2808/
